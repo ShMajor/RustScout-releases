@@ -1,0 +1,1 @@
+# RustScout-releases
